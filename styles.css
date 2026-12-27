@@ -1,4 +1,4 @@
-/* BADDIFY — feuille de styles de la page d'accueil */
+/* BADDIFY —  page d'accueil */
 :root {
   --wine: #310006;
   --wine-deep: #200004;
@@ -13,28 +13,85 @@
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--wine-deep); color: var(--cream); font-family: var(--font); }
 a { color: inherit; text-decoration: none; }
+
+/* Header */
+
 .site-header {
-  position: absolute; z-index: 5; top: 0; left: 0; width: 100%;
-  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
-  padding: 18px clamp(22px, 5vw, 76px);
+position: absolute; z-index: 5; top: 0; left: 0; width: 100%;
+display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
+padding: 18px clamp(22px, 5vw, 76px);
 }
-.brand, .footer-brand { font: 900 1.35rem var(--display); letter-spacing: -.06em; }
-.brand { justify-self: center; grid-column: 2; font-style: italic; }
+
+.brand, .footer-brand { 
+font: 900 1.35rem var(--display); 
+letter-spacing: -.06em; 
+}
+
+.brand { 
+justify-self: center; 
+grid-column: 2; 
+font-style: italic; 
+}
+
 .brand span, .footer-brand span { color: #ff6575; }
+
+/* Barre de navigation */
+
 .main-nav {
-  position: absolute; top: 58px; left: 50%; transform: translateX(-50%);
-  display: flex; gap: 0; padding: 5px; border-radius: 30px;
-  background: #fff; box-shadow: 0 8px 30px #25000655;
+  position: absolute; 
+  top: 58px; 
+  left: 50%; 
+  transform: translateX(-50%);
+  display: flex; 
+  gap: 0; 
+  padding: 5px; 
+  border-radius: 30px;
+  background: #fff; 
+  box-shadow: 0 8px 30px #25000655;
 }
-.main-nav a { color: #210006; padding: 8px 18px; border-radius: 24px; font-size: .64rem; font-weight: 800; text-transform: uppercase; }
-.main-nav a:hover { background: #f3dfe2; }
-.profile { justify-self: end; width: 38px; height: 38px; border: 2px solid #ffffff99; border-radius: 50%; overflow: hidden; }
-.profile img { width: 100%; height: 100%; object-fit: cover; }
+
+.main-nav a { 
+color: #210006; 
+padding: 8px 18px; 
+border-radius: 24px; 
+font-size: .64rem; 
+font-weight: 800; 
+text-transform: uppercase; 
+}
+
+.main-nav a:hover { 
+background: #f3dfe2; 
+}
+
+/* Photo de profil */
+
+.profile { 
+justify-self: end; 
+width: 38px; 
+height: 38px; 
+border: 2px solid #ffffff99; 
+border-radius: 50%; 
+overflow: hidden; 
+}
+
+.profile img { 
+width: 100%; 
+height: 100%; 
+object-fit: cover; 
+}
+
+/* Hero */
 .hero {
-  min-height: 610px; height: min(76vw, 720px); max-height: 760px; position: relative;
-  display: flex; align-items: flex-end; overflow: hidden;
-  background: #8d0014 url("https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=2200&q=90") center 43%/cover no-repeat;
+min-height: 610px; 
+height: min(76vw, 720px); 
+max-height: 760px; 
+position: relative;
+display: flex; 
+align-items: flex-end; 
+overflow: hidden;
+background: #8d0014 url("https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=2200&q=90") center 43%/cover no-repeat;
 }
+
 .hero::before { 
 content: ""; 
 position: absolute; 
@@ -131,6 +188,10 @@ flex: 1;
 background: #ffffff75; 
 }
 
+/* Fin Hero*/
+
+/* Barre de recherche */
+
 .search-wrap { 
 padding: 25px 20px 0; 
 background: var(--wine-deep); 
@@ -172,6 +233,10 @@ height: 29px;
 color: white; 
 background: #8f0016; 
 cursor: pointer; }
+
+/* Fin barre de recherche */
+
+/* Cartes */
 
 .section { 
 width: min(1120px, 86%); 
@@ -273,7 +338,9 @@ font-size: .67rem;
 color: var(--wine); 
 background: white; 
 }
+/* Fin cartes */
 
+/* Cartes genre de musique */
 .genres-section { 
 padding: 30px 0 90px; 
 text-align: center; 
@@ -332,35 +399,9 @@ filter: saturate(1.15);
 margin-top: 36px; 
 min-width: 210px; 
 }
+/* Fin cartes genre de musique */
 
-.concert-strip { 
-display: flex; 
-justify-content: space-between;
-align-items: center; 
-gap: 30px; 
-padding: 58px max(7vw, calc((100vw - 1120px)/2)); 
-background: linear-gradient(110deg, #a60019, #5a0010); 
-}
-
-.concert-strip h2 { 
-max-width: 600px; 
-}
-
-.concert-strip h2 em { 
-color: #ff9aa6; 
-}
-
-.concert-strip p:not(.eyebrow) { 
-max-width: 510px; 
-margin: 12px 0 0; 
-color: #f0cbd0; 
-font-size: .85rem; 
-line-height: 1.6; 
-}
-
-.concert-strip .button { 
-flex-shrink: 0; 
-}
+/* FOOTER */
 
 .site-footer { 
 display: grid; 
@@ -407,6 +448,7 @@ border-top: 1px solid #ffffff2b;
 color: #e8aeb6; 
 font-size: .63rem; }
 
+/* FIN FOOTER */
 
 @media (min-width: 1200px) {
   .hero-content { padding-bottom: 120px; }
