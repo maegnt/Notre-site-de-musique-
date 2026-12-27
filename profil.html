@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Baddify — actualités musicales, artistes, scoops, concerts et événements.">
+  <title>Baddify — L'actu musique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+ <body class="page-profil">
+<!--Profil avec pdp-->
+  <main class="profil">
+    <a class="retour" href="./index.html"><span aria-hidden="true">←</span> Retour au site</a>
+    <h1>Profil</h1>
+    <img class="avatar avatar-grand" src="./images/photo_de_profil.jpeg" alt="Ma photo de profil">
+
+<!--Carte d'informations-->
+
+<!--Profil-->
+    <form class="carte">
+      <header class="carte-tete">
+        <figure class="photo">
+          <img class="avatar" src="./images/photo_de_profil.jpeg" alt="">
+          <label class="modifier" title="Changer la photo">✎
+            <input type="file" accept="image/*" aria-label="Changer la photo">
+          </label>
+        </figure>
+        <hgroup>
+          <h2>Lisa Hamster</h2>
+          <p class="gris">lis.ham@gmail.com</p>
+        </hgroup>
+        <a class="fermer" href="./index.html" aria-label="Fermer">×</a>
+      </header>
+
+    <!--Informations-->
+      <label class="ligne">Nom
+        <input type="text" name="nom" placeholder="Lisa Hamster" autocomplete="name">
+      </label>
+      <label class="ligne">Email
+        <input type="email" name="email" placeholder="lis.ham@gmail.com" autocomplete="email">
+      </label>
+      <label class="ligne">Téléphone
+        <input type="tel" name="telephone" placeholder="+33 ********" autocomplete="tel">
+      </label>
+      <label class="ligne">Pays
+        <input type="text" name="pays" value="France" autocomplete="country-name">
+      </label>
+
+      <!--Bouton Enregistrer-->
+      <button type="button">Enregistrer</button>
+    </form>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="connexion">
+    <a class="footer-brand" href="#">Baddify<span>.</span></a>
+    <div class="footer-links">
+      <a href="#actualites">Actualité</a>
+      <a href="#concerts">Concert</a>
+      <a href="#genres">Connexion</a>
+    </div>
+    <div class="footer-links">
+      <a href="#faq">FAQ</a>
+      <a href="#mentions">Mentions légales</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="socials" aria-label="Réseaux sociaux">
+      <a href="#" aria-label="TikTok">♪</a>
+      <a href="#" aria-label="YouTube">▶</a>
+      <a href="#" aria-label="Instagram">◎</a>
+    </div>
+    <p class="copyright">© 2026 Baddify — Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>
